@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book an appointment at Glow & Co. Salon in Larkana, Sindh. Contact details, WhatsApp booking, address, opening hours, and location map.">
+  <title>Contact & Bookings | Glow & Co. Salon Larkana</title>
+  
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Shared Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo" aria-label="Glow and Co. Salon Home">
+        <span class="logo-mark">G</span>
+        <span>Glow & Co.</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-gold btn-sm">Book Now</a>
+        <button class="nav-toggle" aria-label="Open Navigation Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="mobile-nav-overlay">
+    <div class="mobile-nav-drawer">
+      <div>
+        <div class="mobile-nav-header">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-mark">G</span>
+            <span>Glow & Co.</span>
+          </a>
+          <button class="mobile-nav-close" aria-label="Close Menu" style="background:none; border:none; cursor:pointer;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <nav class="mobile-nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+      <div style="margin-top: 2rem;">
+        <a href="contact.html" class="btn btn-gold" style="width: 100%;">Book an Appointment</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Header Hero -->
+    <section class="section-padding" style="background: radial-gradient(circle at 50% 0%, rgba(201, 162, 75, 0.08) 0%, transparent 70%); border-bottom: 1px solid var(--border-color);">
+      <div class="container" style="text-align: center;">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h1 class="heading-xl" style="max-width: 800px; margin: 0 auto 1.25rem;">Book Your Appointment or Visit Us</h1>
+        <p class="text-lead" style="max-width: 650px; margin: 0 auto;">We welcome walk-ins and scheduled appointments at our Larkana studio. Reserve your slot below.</p>
+      </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="contact-grid">
+          
+          <!-- Booking Form -->
+          <div class="reveal-on-scroll">
+            <div class="card" style="padding: 2.5rem;">
+              <span class="eyebrow">RESERVE A SLOT</span>
+              <h2 class="heading-md" style="margin-bottom: 1.5rem;">Appointment Booking Form</h2>
+
+              <div id="formFeedback" style="display: none; padding: 1rem; border-radius: var(--radius-sm); margin-bottom: 1.5rem; font-size: 0.925rem;"></div>
+
+              <form id="bookingForm" novalidate>
+                <div class="form-group">
+                  <label for="fullName" class="form-label">Full Name *</label>
+                  <input type="text" id="fullName" class="form-control" placeholder="e.g. Fatima Bhutto" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone" class="form-label">Phone Number / WhatsApp *</label>
+                  <input type="tel" id="phone" class="form-control" placeholder="+92 300 1234567" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="serviceSelect" class="form-label">Select Desired Service *</label>
+                  <select id="serviceSelect" class="form-control" required>
+                    <option value="" disabled selected>-- Choose a treatment --</option>
+                    <option value="Keratin Protein Therapy">Keratin Protein Therapy (PKR 4,500)</option>
+                    <option value="Precision Cut & Styling">Precision Cut & Styling (PKR 2,000)</option>
+                    <option value="Global Hair Color">Global Hair Color (PKR 6,500)</option>
+                    <option value="Hydra Glow Organic Facial">Hydra Glow Organic Facial (PKR 5,000)</option>
+                    <option value="Vitamin C Brightening Facial">Vitamin C Brightening Facial (PKR 4,000)</option>
+                    <option value="24K Gold Radiance Facial">24K Gold Radiance Facial (PKR 6,500)</option>
+                    <option value="Signature Party Makeup">Signature Party Makeup (PKR 6,000)</option>
+                    <option value="Barat Bridal Package">Barat Signature Bridal Package (PKR 25,000)</option>
+                    <option value="Valima Bridal Package">Valima Elegance Package (PKR 22,000)</option>
+                    <option value="Deluxe Spa Pedicure & Manicure">Deluxe Spa Pedicure & Manicure (PKR 3,000)</option>
+                    <option value="General Consultation">General Bridal / Skin Consultation</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="appointmentDate" class="form-label">Preferred Date *</label>
+                  <input type="date" id="appointmentDate" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="notes" class="form-label">Special Requests or Notes (Optional)</label>
+                  <textarea id="notes" class="form-control" placeholder="Mention any specific timing preferences or skin sensitivities..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Confirm Booking Request</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Studio Information & Location -->
+          <div class="reveal-on-scroll">
+            
+            <!-- WhatsApp Fast Booking -->
+            <div class="whatsapp-box">
+              <div class="whatsapp-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              </div>
+              <div>
+                <strong style="display: block; font-size: 1rem; color: #1B5E20;">Instant WhatsApp Booking</strong>
+                <p style="font-size: 0.85rem; color: #2E7D32; margin-bottom: 0.5rem;">Need immediate confirmation or bridal consultation?</p>
+                <a href="https://wa.me/923001234567?text=Hello%20Glow%20%26%20Co.%20Salon,%20I%20would%20like%20to%20inquire%20about%20booking%20an%20appointment." target="_blank" rel="noopener" style="font-size: 0.875rem; font-weight: 600; color: #1B5E20; text-decoration: underline;">Chat on WhatsApp (+92 300 1234567) →</a>
+              </div>
+            </div>
+
+            <!-- Opening Hours Card -->
+            <div class="card" style="margin-top: 2rem;">
+              <h3 class="heading-sm" style="margin-bottom: 0.75rem;">Opening Hours</h3>
+              <table class="hours-table">
+                <tr>
+                  <td>Monday – Thursday</td>
+                  <td>10:00 AM – 8:00 PM</td>
+                </tr>
+                <tr>
+                  <td>Friday & Saturday</td>
+                  <td>10:00 AM – 8:30 PM</td>
+                </tr>
+                <tr>
+                  <td>Sunday</td>
+                  <td>11:00 AM – 7:00 PM</td>
+                </tr>
+              </table>
+              <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.75rem;">* Sunday bookings are prioritized for pre-booked Bridal Suites.</p>
+            </div>
+
+            <!-- Location Details & Embedded Map Placeholder -->
+            <div class="card" style="margin-top: 2rem;">
+              <h3 class="heading-sm" style="margin-bottom: 0.5rem;">Studio Address</h3>
+              <p style="font-size: 0.925rem; color: var(--text-secondary); line-height: 1.6;">
+                Station Road, Opposite Royal City Hotel,<br>
+                Larkana City, Sindh, Pakistan.
+              </p>
+              <div style="margin-top: 0.75rem; font-size: 0.9rem; color: var(--primary-teal);">
+                <strong>Phone:</strong> +92 300 1234567 / +92 74 4056789
+              </div>
+
+              <!-- Styled Map Preview Container -->
+              <div class="map-container media-placeholder" style="flex-direction: column; text-align: center; padding: 1.5rem; background: linear-gradient(135deg, #E2DFD7 0%, #D5D0C5 100%);">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--primary-teal)" stroke-width="2" style="margin-bottom: 0.75rem;">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <strong style="color: var(--primary-teal); font-size: 1rem;">Glow & Co. Salon — Local SEO Map Preview</strong>
+                <span style="font-size: 0.825rem; color: var(--text-secondary); margin-top: 0.25rem;">Station Road, Larkana, Sindh</span>
+                <a href="https://maps.google.com/?q=Station+Road+Larkana+Sindh+Pakistan" target="_blank" rel="noopener" class="btn btn-outline btn-sm" style="margin-top: 1rem; background: #FFFFFF;">Open in Google Maps</a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-mark">G</span>
+            <span>Glow & Co.</span>
+          </a>
+          <p>Larkana's trusted corporate beauty & skincare salon. Premium standards, hospital-grade hygiene, and personalized aesthetic care.</p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services & Menu</a></li>
+            <li><a href="contact.html">Contact & Bookings</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Main Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Hair & Keratin</a></li>
+            <li><a href="services.html">Organic Facials</a></li>
+            <li><a href="services.html">Bridal Makeover</a></li>
+            <li><a href="services.html">Nails & Foot Spa</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact & Location</h3>
+          <div class="footer-contact-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Station Road, Near Royal City Hotel, Larkana, Sindh, Pakistan</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>+92 300 1234567 / +92 74 4056789</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Glow & Co. Salon. Portfolio Demo Sample. All rights reserved.</p>
+        <p style="color: var(--secondary-gold);">Designed for Larkana, Sindh</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

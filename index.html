@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Glow & Co. Salon — Larkana's premier beauty, hair, skincare, and bridal salon. Dedicated to hygiene, luxury care, and professional excellence.">
+  <title>Glow & Co. Salon | Luxury Beauty & Hair Salon in Larkana</title>
+  
+  <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Shared Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo" aria-label="Glow and Co. Salon Home">
+        <span class="logo-mark">G</span>
+        <span>Glow & Co.</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-gold btn-sm">Book Now</a>
+        <button class="nav-toggle" aria-label="Open Navigation Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer Overlay -->
+  <div class="mobile-nav-overlay">
+    <div class="mobile-nav-drawer">
+      <div>
+        <div class="mobile-nav-header">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-mark">G</span>
+            <span>Glow & Co.</span>
+          </a>
+          <button class="mobile-nav-close" aria-label="Close Menu" style="background:none; border:none; cursor:pointer;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <nav class="mobile-nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+      <div style="margin-top: 2rem;">
+        <a href="contact.html" class="btn btn-gold" style="width: 100%;">Book an Appointment</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal-on-scroll">
+            <span class="eyebrow">LARKANA'S PREMIER BEAUTY DESTINATION</span>
+            <h1 class="heading-xl">Refined Elegance & Personalized Salon Care</h1>
+            <p class="text-lead">
+              Experience luxury hair styling, organic skincare, and bespoke bridal services in a tranquil, hospital-grade hygienic environment tailored for your comfort.
+            </p>
+            <div class="hero-actions">
+              <a href="contact.html" class="btn btn-primary btn-lg">Book an Appointment</a>
+              <a href="services.html" class="btn btn-outline btn-lg">Explore Services</a>
+            </div>
+
+            <div class="hero-badges">
+              <div class="badge-item">
+                <div class="badge-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Hospital-Grade</strong>
+                  <span>Sterile Protocols</span>
+                </div>
+              </div>
+              <div class="badge-item">
+                <div class="badge-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="8" r="7"></circle>
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <strong>10+ Years</strong>
+                  <span>Serving Larkana</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Media Placeholder Card -->
+          <div class="hero-media-wrapper reveal-on-scroll">
+            <div class="hero-image-card media-placeholder" style="background: linear-gradient(145deg, #0F4C4C 0%, #1A6060 100%); color: #FFFFFF; flex-direction: column; padding: 2.5rem; text-align: center;">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--secondary-gold)" stroke-width="1.5" style="margin-bottom: 1.5rem;">
+                <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+                <path d="M12 14c-2.67 0-8 1.34-8 4v1h16v-1c0-2.66-5.33-4-8-4z"></path>
+              </svg>
+              <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: #FFFFFF; margin-bottom: 0.5rem;">Glow & Co. Salon Studio</h3>
+              <p style="font-size: 0.9rem; color: #C2DCDC; max-width: 280px; line-height: 1.5;">Sample Portfolio Visual Representation (Station Road, Larkana)</p>
+            </div>
+            
+            <div class="floating-badge">
+              <div style="width: 12px; height: 12px; border-radius: 50%; background: #25D366;"></div>
+              <div>
+                <strong style="display: block; font-size: 0.875rem;">Open Today</strong>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">10:00 AM – 8:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Services Preview -->
+    <section class="section-padding" style="background-color: var(--bg-surface-alt);">
+      <div class="container">
+        <div class="section-header center reveal-on-scroll">
+          <span class="eyebrow">OUR SPECIALTIES</span>
+          <h2 class="heading-lg">Featured Salon Services</h2>
+          <p class="text-lead">Tailored treatments crafted by experienced stylists and skin specialists using dermatologically certified products.</p>
+        </div>
+
+        <div class="grid-4 reveal-on-scroll">
+          <!-- Card 1 -->
+          <div class="card service-card">
+            <div>
+              <span class="service-tag">Hair Care</span>
+              <div class="service-header">
+                <h3 class="service-title">Protein & Keratin Therapy</h3>
+                <span class="service-price">PKR 4,500</span>
+              </div>
+              <p class="service-desc">Deep conditioning and structural hair repair treatment for long-lasting silky smoothness and shine.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                90 mins
+              </span>
+              <a href="services.html" class="btn btn-outline btn-sm">Details</a>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card service-card">
+            <div>
+              <span class="service-tag">Skin Care</span>
+              <div class="service-header">
+                <h3 class="service-title">Hydra Glow Organic Facial</h3>
+                <span class="service-price">PKR 5,000</span>
+              </div>
+              <p class="service-desc">Deep pore cleansing, botanical exfoliation, and intense moisture infusion for radiant skin health.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                60 mins
+              </span>
+              <a href="services.html" class="btn btn-outline btn-sm">Details</a>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card service-card">
+            <div>
+              <span class="service-tag">Bridal</span>
+              <div class="service-header">
+                <h3 class="service-title">Signature Bridal Makeover</h3>
+                <span class="service-price">PKR 25,000</span>
+              </div>
+              <p class="service-desc">Complete luxury bridal makeover including HD airbrush makeup, hairstyle, saree draping & consultation.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                3.5 hrs
+              </span>
+              <a href="services.html" class="btn btn-outline btn-sm">Details</a>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="card service-card">
+            <div>
+              <span class="service-tag">Nails & Spa</span>
+              <div class="service-header">
+                <h3 class="service-title">Deluxe Spa Pedicure & Manicure</h3>
+                <span class="service-price">PKR 3,000</span>
+              </div>
+              <p class="service-desc">Relaxing herbal soak, exfoliation scrub, nail shaping, and deep hand-and-foot massage therapy.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                75 mins
+              </span>
+              <a href="services.html" class="btn btn-outline btn-sm">Details</a>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;" class="reveal-on-scroll">
+          <a href="services.html" class="btn btn-primary btn-lg">View Full Services Menu & Pricing →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header center reveal-on-scroll">
+          <span class="eyebrow">OUR COMMITMENT</span>
+          <h2 class="heading-lg">Why Clients Trust Glow & Co.</h2>
+          <p class="text-lead">We maintain rigorous corporate standards of hygiene, safety, and personalized beauty care in Larkana.</p>
+        </div>
+
+        <div class="grid-4 reveal-on-scroll">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="8.5" cy="7" r="4"></circle>
+                <polyline points="17 11 19 13 23 9"></polyline>
+              </svg>
+            </div>
+            <h3>Certified Specialists</h3>
+            <p>Our lead estheticians and hair artists hold internationally recognized beauty & cosmetology certifications.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Hospital-Grade Sanitation</h3>
+            <p>Medical-grade autoclave sterilization for all non-disposable metal tools and single-use hygienic client towels.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3>10+ Years in Larkana</h3>
+            <p>Proudly serving the families of Larkana with dependable, professional salon services for over a decade.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                <line x1="15" y1="9" x2="15.01" y2="9"></line>
+              </svg>
+            </div>
+            <h3>100% Organic Products</h3>
+            <p>We source authentic, dermatologist-approved skincare and scalp-friendly organic hair formulations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="section-padding" style="background-color: var(--bg-surface-alt);">
+      <div class="container">
+        <div class="section-header center reveal-on-scroll">
+          <span class="eyebrow">TESTIMONIALS</span>
+          <h2 class="heading-lg">What Our Clients Say</h2>
+          <p class="text-lead">Real feedback from valued patrons across Larkana and surrounding areas.</p>
+        </div>
+
+        <div class="grid-3 reveal-on-scroll">
+          <!-- Testimonial 1 -->
+          <div class="card testimonial-card">
+            <div>
+              <div class="star-rating" aria-label="5 out of 5 stars">
+                ★★★★★
+              </div>
+              <p class="testimonial-quote">"Glow & Co. is hands-down the most hygienic and trustworthy salon in Larkana. Their bridal makeover for my wedding was absolute perfection — natural, glowing, and long-lasting."</p>
+            </div>
+            <div class="client-info">
+              <div class="client-avatar">FB</div>
+              <div class="client-meta">
+                <strong>Fatima Bhutto</strong>
+                <span>Verified Client • Larkana</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="card testimonial-card">
+            <div>
+              <div class="star-rating" aria-label="5 out of 5 stars">
+                ★★★★★
+              </div>
+              <p class="testimonial-quote">"As a healthcare professional, hygiene is my absolute top priority. Glow & Co. exceeds all hospital sanitation standards. Their organic facial treatment left my skin refreshed for weeks."</p>
+            </div>
+            <div class="client-info">
+              <div class="client-avatar">SS</div>
+              <div class="client-meta">
+                <strong>Dr. Sadia Soomro</strong>
+                <span>Verified Client • Larkana</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="card testimonial-card">
+            <div>
+              <div class="star-rating" aria-label="5 out of 5 stars">
+                ★★★★★
+              </div>
+              <p class="testimonial-quote">"Warm, professional staff and transparent pricing. Their hair colorist took the time to explain the entire keratin treatment process. I wouldn't trust any other salon."</p>
+            </div>
+            <div class="client-info">
+              <div class="client-avatar">AC</div>
+              <div class="client-meta">
+                <strong>Ayesha Chandio</strong>
+                <span>Verified Client • Larkana</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA Banner -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="cta-banner reveal-on-scroll">
+          <span class="eyebrow" style="color: var(--secondary-gold);">SCHEDULE YOUR VISIT</span>
+          <h2 class="heading-lg">Experience Corporate Beauty Excellence</h2>
+          <p>Book your personalized appointment today or consult with our lead beauty specialists over WhatsApp.</p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="contact.html" class="btn btn-gold btn-lg">Book an Appointment Now</a>
+            <a href="https://wa.me/923001234567" target="_blank" rel="noopener" class="btn btn-outline-gold btn-lg">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-mark">G</span>
+            <span>Glow & Co.</span>
+          </a>
+          <p>Larkana's trusted corporate beauty & skincare salon. Premium standards, hospital-grade hygiene, and personalized aesthetic care.</p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services & Menu</a></li>
+            <li><a href="contact.html">Contact & Bookings</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Main Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Hair & Keratin</a></li>
+            <li><a href="services.html">Organic Facials</a></li>
+            <li><a href="services.html">Bridal Makeover</a></li>
+            <li><a href="services.html">Nails & Foot Spa</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact & Location</h3>
+          <div class="footer-contact-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Station Road, Near Royal City Hotel, Larkana, Sindh, Pakistan</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>+92 300 1234567 / +92 74 4056789</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Glow & Co. Salon. Portfolio Demo Sample. All rights reserved.</p>
+        <p style="color: var(--secondary-gold);">Designed for Larkana, Sindh</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
