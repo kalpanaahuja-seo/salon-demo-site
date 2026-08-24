@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#F4F0E8"/>
+  <circle cx="200" cy="150" r="70" fill="#0F4C4C"/>
+  <path d="M 90,360 C 90,250 140,230 200,230 C 260,230 310,250 310,360 Z" fill="#0F4C4C"/>
+  <circle cx="200" cy="140" r="55" fill="#F5EBE0"/>
+  <path d="M 140,135 C 140,80 260,80 260,135 C 260,180 235,190 230,160 C 230,100 170,100 170,160 Z" fill="#4A2E1A"/>
+  <text x="200" y="380" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#0F4C4C" text-anchor="middle">HIRA KALHORO</text>
+</svg>

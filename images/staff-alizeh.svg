@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#F4F0E8"/>
+  <circle cx="200" cy="150" r="70" fill="#0F4C4C"/>
+  <path d="M 90,360 C 90,250 140,230 200,230 C 260,230 310,250 310,360 Z" fill="#0F4C4C"/>
+  <circle cx="200" cy="140" r="55" fill="#F5EBE0"/>
+  <!-- Hair & Stethoscope/Medical Silhouette -->
+  <path d="M 145,135 C 145,75 255,75 255,135 C 255,175 245,190 235,160 C 235,95 165,95 165,160 Z" fill="#3D2612"/>
+  <text x="200" y="380" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#0F4C4C" text-anchor="middle">DR. ALIZEH SHAH</text>
+</svg>

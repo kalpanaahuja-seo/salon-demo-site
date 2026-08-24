@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" rx="12" fill="#EBF3F3"/>
+  <g transform="translate(200, 140)">
+    <circle cx="0" cy="0" r="50" fill="#0F4C4C"/>
+    <!-- Scissors & Comb motif -->
+    <path d="M -20,-20 L 20,20 M -20,20 L 20,-20" stroke="#C9A24B" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-25" cy="-25" r="10" fill="none" stroke="#C9A24B" stroke-width="3"/>
+    <circle cx="25" cy="25" r="10" fill="none" stroke="#C9A24B" stroke-width="3"/>
+  </g>
+  <text x="200" y="240" font-family="'Playfair Display', serif" font-size="20" font-weight="bold" fill="#0F4C4C" text-anchor="middle">Hair Care & Keratin Therapy</text>
+</svg>

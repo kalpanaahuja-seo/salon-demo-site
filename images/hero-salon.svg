@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F4C4C"/>
+      <stop offset="100%" stop-color="#082A2A"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2B755"/>
+      <stop offset="100%" stop-color="#C9A24B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" rx="24" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Geometric Decorative Curves -->
+  <circle cx="700" cy="100" r="250" fill="none" stroke="rgba(201, 162, 75, 0.15)" stroke-width="2"/>
+  <circle cx="100" cy="500" r="180" fill="none" stroke="rgba(201, 162, 75, 0.1)" stroke-width="1.5"/>
+
+  <!-- Salon Arch Frame -->
+  <path d="M 250,550 V 220 A 150,150 0 0,1 550,220 V 550 Z" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+  <path d="M 270,550 V 230 A 130,130 0 0,1 530,230 V 550 Z" fill="rgba(255, 255, 255, 0.04)"/>
+
+  <!-- Salon Crest Icon -->
+  <g transform="translate(400, 240)">
+    <!-- Flower Lotus Motif -->
+    <path d="M 0,-40 C 20,-20 35,0 0,40 C -35,0 -20,-20 0,-40 Z" fill="url(#goldGrad)"/>
+    <path d="M -30,-10 C -15,0 0,20 -40,30 C -40,-10 -25,-10 -30,-10 Z" fill="url(#goldGrad)" opacity="0.8"/>
+    <path d="M 30,-10 C 15,0 0,20 40,30 C 40,-10 25,-10 30,-10 Z" fill="url(#goldGrad)" opacity="0.8"/>
+    <circle cx="0" cy="-45" r="5" fill="#E2B755"/>
+  </g>
+
+  <!-- Typography Banner -->
+  <text x="400" y="380" font-family="'Playfair Display', serif" font-size="38" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">GLOW &amp; CO. SALON</text>
+  <text x="400" y="420" font-family="'Inter', sans-serif" font-size="16" font-weight="500" fill="#C9A24B" text-anchor="middle" letter-spacing="4">LUXURY BEAUTY &amp; HYGIENE STUDIO</text>
+  <text x="400" y="460" font-family="'Inter', sans-serif" font-size="14" fill="#A5C4C4" text-anchor="middle">Station Road • Larkana, Sindh, Pakistan</text>
+  
+  <!-- Quality Badge Pill -->
+  <rect x="280" y="495" width="240" height="36" rx="18" fill="rgba(201, 162, 75, 0.2)" stroke="#C9A24B" stroke-width="1"/>
+  <text x="400" y="518" font-family="'Inter', sans-serif" font-size="13" font-weight="600" fill="#E2B755" text-anchor="middle">★ Hospital-Grade Hygiene Certified ★</text>
+</svg>

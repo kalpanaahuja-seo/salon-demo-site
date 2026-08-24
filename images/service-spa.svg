@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" rx="12" fill="#EBF3F3"/>
+  <g transform="translate(200, 140)">
+    <circle cx="0" cy="0" r="50" fill="#0F4C4C"/>
+    <!-- Spa candle & leaf motif -->
+    <rect x="-10" y="-15" width="20" height="30" rx="4" fill="#C9A24B"/>
+    <path d="M 0,-25 Q 6,-20 0,-15 Q -6,-20 0,-25 Z" fill="#E2B755"/>
+  </g>
+  <text x="200" y="240" font-family="'Playfair Display', serif" font-size="20" font-weight="bold" fill="#0F4C4C" text-anchor="middle">Deluxe Nails &amp; Spa Pedicure</text>
+</svg>
